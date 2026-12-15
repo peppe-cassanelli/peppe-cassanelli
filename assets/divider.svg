@@ -1,4 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="16" viewBox="0 0 1000 16">
-<defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#a27add" stop-opacity="0"/><stop offset=".5" stop-color="#9100FF"/><stop offset="1" stop-color="#a27add" stop-opacity="0"/></linearGradient></defs>
-<rect x="0" y="7" width="1000" height="2" fill="url(#g)"/>
-<circle r="4" cy="8" fill="#a27add"><animate attributeName="cx" values="0;1000" dur="4s" repeatCount="indefinite"/></circle></svg>
